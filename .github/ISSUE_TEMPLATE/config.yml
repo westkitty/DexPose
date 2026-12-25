@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Setup and contributor documentation
-    url: https://github.com/westkitty/Project-Template#documentation
-    about: Read the template setup, deployment, and contribution guides.
+    url: https://github.com/westkitty/DexPose#documentation
+    about: Read the user guide, architecture, and contribution guides.

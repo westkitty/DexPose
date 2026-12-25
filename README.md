@@ -1,54 +1,66 @@
-# Project Template
+# DexPose
 
-A framework-neutral starting point for a GitHub project. It pairs an editable static site with issue forms, pull request and release checklists, test automation, and a record of what has been verified.
+A workbench for composing reference packets for recurring characters. It runs on your computer and works with any image generator.
 
-## Create a repository
+Character, pose, camera, expression, costume, style and depth each have their own slot. DexPose checks that they agree, then exports one packet with the prompt, credits, checksums and every image you are allowed to share.
 
-1. On the [template repository](https://github.com/westkitty/Project-Template), choose **Use this template → Create a new repository**. Set your project name and visibility, then clone the new repository.
-2. Customize the starter using the checklist below.
-3. Preview locally and run validation before publishing.
+![DexPose with a character, a pose and its matching depth map](docs/images/workbench.png)
 
-### Customize
+## Start
 
-- [ ] Replace `<PROJECT_NAME>` and `<PROJECT_PURPOSE>` in the starter HTML (written there as HTML entities). Set its title, theme color, and appropriate next steps.
-- [ ] Rewrite this README for your project. Set the repository URL, owner, status, and date in [PROJECT_STATE.md](PROJECT_STATE.md).
-- [ ] Set `<SECURITY_CONTACT>` to a private reporting route and define supported versions in [SECURITY.md](SECURITY.md).
-- [ ] Review the MIT license, templates, and any tests that need to change with your project. Update the issue chooser’s documentation link if you want it to point to your repository. Keep the existing copyright and license notice with substantial portions of this template.
-- [ ] If you publish a site, set the Pages source, verify the deployment, and record its live URL and evidence.
-- [ ] If you track work in GitHub Projects, link a board using the setup guide.
-
-## Preview and validate
-
-From the repository root with Python 3 installed:
+You need [Node.js](https://nodejs.org/) 24.3 or later.
 
 ```sh
-python3 -m http.server --bind 127.0.0.1 8000
+npm ci
+npm start
 ```
 
-Open <http://127.0.0.1:8000/>. Edit `index.html`, `styles.css`, or `app.js` and reload. The starter has no build step or external runtime dependency.
+This opens the workbench in your browser. The address contains a private session key, so use the full address that is printed in the terminal.
 
-```sh
-python3 -m unittest discover -s tests -v
-```
+## What you can do
 
-Tests use the Python standard library. If Ruby with its bundled Psych YAML parser is present, the suite also parses the workflow and issue-template YAML. Otherwise it reports that syntax check as skipped. The validation workflow runs on pushes and pull requests.
+- **Find references.** Search the built-in human, dog and cat mannequins, import your own images, or turn on the online [AI Pose Gallery](https://ai-pose-gallery.anhao.app/).
+- **Use approved characters.** Add a manifest for a character you have approved. DexPose checks the approval and every image checksum each time it uses them.
+- **Catch conflicts.** It stops you exporting a depth map from another pose or camera, a human pose on a dog, an image in the wrong slot, or a change the character's rules forbid.
+- **Compare camera views.** Switch the pose, camera and depth map to another view together.
+- **Export a packet.** You get JSON, Markdown, images and a checksum list. The same content always gives the same digest.
+- **Connect an agent.** Claude Code, Codex and other MCP clients can search, validate and read packets. They cannot change anything.
 
-## Publish to GitHub Pages
+## Privacy
 
-In the new repository, go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. Pages settings are repository-level configuration. A repository created from this template needs its own source selection even though it inherits the workflow.
+- The service listens only on `127.0.0.1` and needs a session key.
+- Online references are off until you turn them on. The Privacy button lists every request made.
+- When they are on, your search words go to the gallery. Searches containing a character's name, their private notes or a project title are stopped first.
+- Your character images stay where they are. DexPose opens them read-only and does not copy them, unless you choose to include them in a packet.
+- Agents cannot read compositions or packets for private characters unless you allow it.
+- Your work is stored in `workspace/`, which Git ignores. Set `DEXPOSE_WORKSPACE` to use another folder.
 
-The deployment workflow uses the repository's configured default branch instead of a hardcoded branch name. Push to that branch or select it in **Actions → Deploy GitHub Pages → Run workflow**. Verify the URL shown in the successful deployment. The [deployment guide](docs/DEPLOYMENT.md) covers the artifact contents, environment, and troubleshooting.
+## Keyboard
+
+| Key | Action |
+| --- | --- |
+| `/` | Search references |
+| Arrow keys | Move through results |
+| Enter | Show details |
+| `U` | Use the selected reference |
+| Command-S or Control-S | Save |
 
 ## Documentation
 
 | File | Use |
 | --- | --- |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Acceptance criteria, focused changes, and review |
-| [SECURITY.md](SECURITY.md) | Private reporting and supported versions |
-| [PROJECT_STATE.md](PROJECT_STATE.md) | Current status, open work, and where to resume |
-| [FEATURE_MATRIX.md](FEATURE_MATRIX.md) | Capabilities and verification status |
-| [EVIDENCE.md](EVIDENCE.md) | Reproducible validation and deployment records |
-| [Deployment](docs/DEPLOYMENT.md) | Pages settings, publishing, and live checks |
-| [GitHub Projects](docs/GITHUB_PROJECTS.md) | Board fields, views, and issue workflow |
-| [Release checklist](.github/RELEASE_CHECKLIST.md) | Checks before and after publication |
-| [MIT license](LICENSE) | License and copyright notice |
+| [User guide](docs/GUIDE.md) | Characters, packets, agents, ComfyUI and backups |
+| [Architecture](docs/ARCHITECTURE.md) | How the code is organized and what it protects |
+| [Implementation plan](docs/DEXPOSE_PLAN.md) | The original plan and phase gates |
+| [Project state](PROJECT_STATE.md) | What is done and what is left |
+| [Feature matrix](FEATURE_MATRIX.md) | Each capability and how it was verified |
+| [Evidence](EVIDENCE.md) | Commands, environments and results |
+| [Contributing](CONTRIBUTING.md) | How to propose a change |
+| [Security](SECURITY.md) | Reporting a vulnerability |
+| [Deployment](docs/DEPLOYMENT.md) | Publishing the synthetic demo |
+| [GitHub Projects](docs/GITHUB_PROJECTS.md) | Optional project board |
+| [Release checklist](.github/RELEASE_CHECKLIST.md) | Checks before and after a release |
+
+## License
+
+The code is under the [MIT license](LICENSE). The images in `fixtures/` are original and [public domain](fixtures/LICENSE.md). Images from the online gallery keep their own licenses, and most cannot be redistributed.
