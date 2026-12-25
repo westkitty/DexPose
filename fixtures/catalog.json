@@ -1,0 +1,4477 @@
+{
+  "entries": [
+    {
+      "file": "images/h01-stand-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7dfcc48c0829b88b91429a249e97fcd01705b92c58835fafffce5669fb2f87c6",
+        "pairId": "synthetic:h01-stand-front",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "7dfcc48c0829b88b91429a249e97fcd01705b92c58835fafffce5669fb2f87c6",
+        "sourceId": "h01-stand-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-front.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed"
+        ],
+        "title": "Standing, relaxed (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:4f418a664874e2338e900f9f34351b180dd7afe63201b4cbb53d24b25e5e9dce",
+        "pairId": "synthetic:h01-stand-front",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "4f418a664874e2338e900f9f34351b180dd7afe63201b4cbb53d24b25e5e9dce",
+        "sourceId": "h01-stand-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-front-depth.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed",
+          "depth"
+        ],
+        "title": "Standing, relaxed, depth (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a7f4ce3042df4cbfa18806db4884ec0fcfb60bc7999bff3f57915e83b86ea438",
+        "pairId": "synthetic:h01-stand-three-quarter",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a7f4ce3042df4cbfa18806db4884ec0fcfb60bc7999bff3f57915e83b86ea438",
+        "sourceId": "h01-stand-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-three-quarter.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed"
+        ],
+        "title": "Standing, relaxed (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:4bd901c6d8a072253b23cecac7d077ac898430c2f8058d5086fb755bcd410a2e",
+        "pairId": "synthetic:h01-stand-three-quarter",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "4bd901c6d8a072253b23cecac7d077ac898430c2f8058d5086fb755bcd410a2e",
+        "sourceId": "h01-stand-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-three-quarter-depth.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed",
+          "depth"
+        ],
+        "title": "Standing, relaxed, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:71963bdf82413a8a78ac7e317470216e6ab16c50b48b6fd4605a64c4ce716480",
+        "pairId": "synthetic:h01-stand-side",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "71963bdf82413a8a78ac7e317470216e6ab16c50b48b6fd4605a64c4ce716480",
+        "sourceId": "h01-stand-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-side.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed"
+        ],
+        "title": "Standing, relaxed (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:9fd9c5b9e99edd755d3dee6a46f1aa1dba8700eb2df42168ed29ea69e5ae49d9",
+        "pairId": "synthetic:h01-stand-side",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "9fd9c5b9e99edd755d3dee6a46f1aa1dba8700eb2df42168ed29ea69e5ae49d9",
+        "sourceId": "h01-stand-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-side-depth.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed",
+          "depth"
+        ],
+        "title": "Standing, relaxed, depth (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:2f7eeefda2fc643efc53335bb73a0234ec4840f709374a92f4ddc95f84cabed2",
+        "pairId": "synthetic:h01-stand-high",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "2f7eeefda2fc643efc53335bb73a0234ec4840f709374a92f4ddc95f84cabed2",
+        "sourceId": "h01-stand-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-high.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed"
+        ],
+        "title": "Standing, relaxed (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7152d14bcf3b2729ff96144ffbfd84c8a3a8384280d056fd1cc58aff5fb12bc5",
+        "pairId": "synthetic:h01-stand-high",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "7152d14bcf3b2729ff96144ffbfd84c8a3a8384280d056fd1cc58aff5fb12bc5",
+        "sourceId": "h01-stand-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-high-depth.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed",
+          "depth"
+        ],
+        "title": "Standing, relaxed, depth (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:340ef6dfbbdeadc8ff1440cb262f8aa50697a6f07ee7c22644b0a8509cf606cc",
+        "pairId": "synthetic:h01-stand-low",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "340ef6dfbbdeadc8ff1440cb262f8aa50697a6f07ee7c22644b0a8509cf606cc",
+        "sourceId": "h01-stand-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-low.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed"
+        ],
+        "title": "Standing, relaxed (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h01-stand-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h01-stand-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:ff45e144bc7eeed93695e66f9b34fa0619742b16869a9897c2e0706b0c50c310",
+        "pairId": "synthetic:h01-stand-low",
+        "poseGroupId": "synthetic:h01-stand",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "ff45e144bc7eeed93695e66f9b34fa0619742b16869a9897c2e0706b0c50c310",
+        "sourceId": "h01-stand-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h01-stand-low-depth.png",
+        "tags": [
+          "standing",
+          "neutral",
+          "relaxed",
+          "depth"
+        ],
+        "title": "Standing, relaxed, depth (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:39b8038a53ef866eaae2fc5ebe01808b0d8cc4126bb859a283125e28a60165ec",
+        "pairId": "synthetic:h02-contrapposto-front",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "39b8038a53ef866eaae2fc5ebe01808b0d8cc4126bb859a283125e28a60165ec",
+        "sourceId": "h02-contrapposto-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-front.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip"
+        ],
+        "title": "Contrapposto, hand on hip (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:fcb2ae6a7129987668b0ae9a0d4ba050328a0eb0d34c8214238c5144fdfaf7b7",
+        "pairId": "synthetic:h02-contrapposto-front",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "fcb2ae6a7129987668b0ae9a0d4ba050328a0eb0d34c8214238c5144fdfaf7b7",
+        "sourceId": "h02-contrapposto-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-front-depth.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip",
+          "depth"
+        ],
+        "title": "Contrapposto, hand on hip, depth (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:d37f92c627bec98f68ca8f1da967b77f331dbe147f111e30177b131c7f37d45f",
+        "pairId": "synthetic:h02-contrapposto-three-quarter",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "d37f92c627bec98f68ca8f1da967b77f331dbe147f111e30177b131c7f37d45f",
+        "sourceId": "h02-contrapposto-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-three-quarter.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip"
+        ],
+        "title": "Contrapposto, hand on hip (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6fb1962961b99652a618c8a33d01541be093ade9b190f96642c22ed048952ad0",
+        "pairId": "synthetic:h02-contrapposto-three-quarter",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "6fb1962961b99652a618c8a33d01541be093ade9b190f96642c22ed048952ad0",
+        "sourceId": "h02-contrapposto-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-three-quarter-depth.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip",
+          "depth"
+        ],
+        "title": "Contrapposto, hand on hip, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3d6c123acb3b72fc481b312ad4db5ce7ac76bb1aa1536440aa3cefdb7a118c5e",
+        "pairId": "synthetic:h02-contrapposto-side",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "3d6c123acb3b72fc481b312ad4db5ce7ac76bb1aa1536440aa3cefdb7a118c5e",
+        "sourceId": "h02-contrapposto-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-side.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip"
+        ],
+        "title": "Contrapposto, hand on hip (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:fc4d5ff3fe7446c2c5a25d76df8b3dddbde729e7e81946759686cdc3b8cbabe3",
+        "pairId": "synthetic:h02-contrapposto-side",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "fc4d5ff3fe7446c2c5a25d76df8b3dddbde729e7e81946759686cdc3b8cbabe3",
+        "sourceId": "h02-contrapposto-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-side-depth.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip",
+          "depth"
+        ],
+        "title": "Contrapposto, hand on hip, depth (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:f0eb62b86c3ff1e0f892cd69151e2acb80f34e50d556236f542f4ff634101c6c",
+        "pairId": "synthetic:h02-contrapposto-high",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "f0eb62b86c3ff1e0f892cd69151e2acb80f34e50d556236f542f4ff634101c6c",
+        "sourceId": "h02-contrapposto-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-high.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip"
+        ],
+        "title": "Contrapposto, hand on hip (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:014dfffb5ee5561a79280067c28c98d8425cac586a59d97f4daffe2421115b46",
+        "pairId": "synthetic:h02-contrapposto-high",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "014dfffb5ee5561a79280067c28c98d8425cac586a59d97f4daffe2421115b46",
+        "sourceId": "h02-contrapposto-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-high-depth.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip",
+          "depth"
+        ],
+        "title": "Contrapposto, hand on hip, depth (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:fe642d48a7282c7415ebc519886fab7de8a4fc4daecf3914edd84c235a5061c5",
+        "pairId": "synthetic:h02-contrapposto-low",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "fe642d48a7282c7415ebc519886fab7de8a4fc4daecf3914edd84c235a5061c5",
+        "sourceId": "h02-contrapposto-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-low.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip"
+        ],
+        "title": "Contrapposto, hand on hip (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h02-contrapposto-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h02-contrapposto-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3c34af0202cfd04b6cc038da7b280061ea70410ac8a4adfe48b4d9b886f00f38",
+        "pairId": "synthetic:h02-contrapposto-low",
+        "poseGroupId": "synthetic:h02-contrapposto",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "3c34af0202cfd04b6cc038da7b280061ea70410ac8a4adfe48b4d9b886f00f38",
+        "sourceId": "h02-contrapposto-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h02-contrapposto-low-depth.png",
+        "tags": [
+          "standing",
+          "contrapposto",
+          "hand on hip",
+          "depth"
+        ],
+        "title": "Contrapposto, hand on hip, depth (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e73e559c7ced4c058832683d6e3f4a21dcbf298a3f8d7f2f119bfde53d47bc00",
+        "pairId": "synthetic:h03-walk-front",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "e73e559c7ced4c058832683d6e3f4a21dcbf298a3f8d7f2f119bfde53d47bc00",
+        "sourceId": "h03-walk-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-front.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement"
+        ],
+        "title": "Walking, mid-stride (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:63124099cda6f17f754017df186ee691cddda9ed176d25dce111e4b1603f3230",
+        "pairId": "synthetic:h03-walk-front",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "63124099cda6f17f754017df186ee691cddda9ed176d25dce111e4b1603f3230",
+        "sourceId": "h03-walk-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-front-depth.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement",
+          "depth"
+        ],
+        "title": "Walking, mid-stride, depth (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:279436ec58a227686f9c82767b0a64f7af6b4959d4edec89e0582f731b08554f",
+        "pairId": "synthetic:h03-walk-three-quarter",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "279436ec58a227686f9c82767b0a64f7af6b4959d4edec89e0582f731b08554f",
+        "sourceId": "h03-walk-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-three-quarter.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement"
+        ],
+        "title": "Walking, mid-stride (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:b8237890480711e31ed26d12ff472bce9265136c04ff4e3e68df9abb43ce4503",
+        "pairId": "synthetic:h03-walk-three-quarter",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "b8237890480711e31ed26d12ff472bce9265136c04ff4e3e68df9abb43ce4503",
+        "sourceId": "h03-walk-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-three-quarter-depth.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement",
+          "depth"
+        ],
+        "title": "Walking, mid-stride, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:b49627bde7c68113310c9e87d7a10cefae2a88070cda627e2dd2acc2d6c9ad73",
+        "pairId": "synthetic:h03-walk-side",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "b49627bde7c68113310c9e87d7a10cefae2a88070cda627e2dd2acc2d6c9ad73",
+        "sourceId": "h03-walk-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-side.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement"
+        ],
+        "title": "Walking, mid-stride (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:b16c1f70fc7be7b84fdcb26b183c140ff00fd247613eb4e61868a9a919f861f2",
+        "pairId": "synthetic:h03-walk-side",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "b16c1f70fc7be7b84fdcb26b183c140ff00fd247613eb4e61868a9a919f861f2",
+        "sourceId": "h03-walk-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-side-depth.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement",
+          "depth"
+        ],
+        "title": "Walking, mid-stride, depth (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3b7456f10800e43af66c6983c45d94ded88917d9ce15ae06b6700a9e88cff4cc",
+        "pairId": "synthetic:h03-walk-high",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "3b7456f10800e43af66c6983c45d94ded88917d9ce15ae06b6700a9e88cff4cc",
+        "sourceId": "h03-walk-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-high.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement"
+        ],
+        "title": "Walking, mid-stride (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:9b88fa02aedfaf31061abc7240cdfb7a6d10e01c8c4993fbe19313888468fe1b",
+        "pairId": "synthetic:h03-walk-high",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "9b88fa02aedfaf31061abc7240cdfb7a6d10e01c8c4993fbe19313888468fe1b",
+        "sourceId": "h03-walk-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-high-depth.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement",
+          "depth"
+        ],
+        "title": "Walking, mid-stride, depth (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:af92329482645b13b80dd735c5faf86b575d7d78d0cb52a9811f0c142af6ccd5",
+        "pairId": "synthetic:h03-walk-low",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "af92329482645b13b80dd735c5faf86b575d7d78d0cb52a9811f0c142af6ccd5",
+        "sourceId": "h03-walk-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-low.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement"
+        ],
+        "title": "Walking, mid-stride (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h03-walk-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h03-walk-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:770f7df44695b59c85586bcc96b8649850c8ef14ae824eb44098702c668eb7f5",
+        "pairId": "synthetic:h03-walk-low",
+        "poseGroupId": "synthetic:h03-walk",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "770f7df44695b59c85586bcc96b8649850c8ef14ae824eb44098702c668eb7f5",
+        "sourceId": "h03-walk-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h03-walk-low-depth.png",
+        "tags": [
+          "walking",
+          "stride",
+          "movement",
+          "depth"
+        ],
+        "title": "Walking, mid-stride, depth (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:fcec38c739b2be2c5a066c71179eb6e57b1c0a96262488749bdd96447063095b",
+        "pairId": "synthetic:h04-sit-front",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "fcec38c739b2be2c5a066c71179eb6e57b1c0a96262488749bdd96447063095b",
+        "sourceId": "h04-sit-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-front.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest"
+        ],
+        "title": "Seated, hands on knees (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:fda6fcb4ba3d3d1db23de4f3a566218670a118a4585d62159b6d9039dee7a817",
+        "pairId": "synthetic:h04-sit-front",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "fda6fcb4ba3d3d1db23de4f3a566218670a118a4585d62159b6d9039dee7a817",
+        "sourceId": "h04-sit-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-front-depth.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest",
+          "depth"
+        ],
+        "title": "Seated, hands on knees, depth (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:5d7a864dcadc0f1c0c18e57447d6b6578e648df1e531787159dfcc2056a6f32d",
+        "pairId": "synthetic:h04-sit-three-quarter",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "5d7a864dcadc0f1c0c18e57447d6b6578e648df1e531787159dfcc2056a6f32d",
+        "sourceId": "h04-sit-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-three-quarter.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest"
+        ],
+        "title": "Seated, hands on knees (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3928352ff2cde8a0851c3aaaa6d02340b6997af255f99218faecc13d691ff6c1",
+        "pairId": "synthetic:h04-sit-three-quarter",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "3928352ff2cde8a0851c3aaaa6d02340b6997af255f99218faecc13d691ff6c1",
+        "sourceId": "h04-sit-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-three-quarter-depth.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest",
+          "depth"
+        ],
+        "title": "Seated, hands on knees, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c9d8d9c76fb1a9240aa303e41c86ebb5ec64513b0bca3ae66cf4813d74e1da1c",
+        "pairId": "synthetic:h04-sit-side",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "c9d8d9c76fb1a9240aa303e41c86ebb5ec64513b0bca3ae66cf4813d74e1da1c",
+        "sourceId": "h04-sit-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-side.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest"
+        ],
+        "title": "Seated, hands on knees (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0852b9340bf35efc3d264bcc84f6d380e864bce7372ae343a22276d5f99de3e9",
+        "pairId": "synthetic:h04-sit-side",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "0852b9340bf35efc3d264bcc84f6d380e864bce7372ae343a22276d5f99de3e9",
+        "sourceId": "h04-sit-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-side-depth.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest",
+          "depth"
+        ],
+        "title": "Seated, hands on knees, depth (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:2e22b62be4633134e35c4bd5df507c46eb2f05e4cb21124e531a17d9bbe42243",
+        "pairId": "synthetic:h04-sit-high",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "2e22b62be4633134e35c4bd5df507c46eb2f05e4cb21124e531a17d9bbe42243",
+        "sourceId": "h04-sit-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-high.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest"
+        ],
+        "title": "Seated, hands on knees (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:bf6bdbbb242ac192e7543e42b6d8aa6651e877ba071a753f236782d5084a695b",
+        "pairId": "synthetic:h04-sit-high",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "bf6bdbbb242ac192e7543e42b6d8aa6651e877ba071a753f236782d5084a695b",
+        "sourceId": "h04-sit-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-high-depth.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest",
+          "depth"
+        ],
+        "title": "Seated, hands on knees, depth (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:40d2eccb35f81a67d8cca08fc4e6996d8a2fdcdbad1c1272af9430a0ce41395e",
+        "pairId": "synthetic:h04-sit-low",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "40d2eccb35f81a67d8cca08fc4e6996d8a2fdcdbad1c1272af9430a0ce41395e",
+        "sourceId": "h04-sit-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-low.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest"
+        ],
+        "title": "Seated, hands on knees (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h04-sit-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h04-sit-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:f623fc31689766a45194cdc1f8d929a1057a29f6af19dcf3386957268069aebe",
+        "pairId": "synthetic:h04-sit-low",
+        "poseGroupId": "synthetic:h04-sit",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "f623fc31689766a45194cdc1f8d929a1057a29f6af19dcf3386957268069aebe",
+        "sourceId": "h04-sit-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h04-sit-low-depth.png",
+        "tags": [
+          "sitting",
+          "seated",
+          "rest",
+          "depth"
+        ],
+        "title": "Seated, hands on knees, depth (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:f1fba83e62bb2891ea8d65237d7f87192bcc677ede575c39e1e8294e0865af4d",
+        "pairId": "synthetic:h05-reach-front",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "f1fba83e62bb2891ea8d65237d7f87192bcc677ede575c39e1e8294e0865af4d",
+        "sourceId": "h05-reach-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-front.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch"
+        ],
+        "title": "Reaching up, one arm (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:d995af7e66f8d167faa62da1e19a10f687f8d9fa6adb43800ff63b5c58e51d01",
+        "pairId": "synthetic:h05-reach-front",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "d995af7e66f8d167faa62da1e19a10f687f8d9fa6adb43800ff63b5c58e51d01",
+        "sourceId": "h05-reach-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-front-depth.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch",
+          "depth"
+        ],
+        "title": "Reaching up, one arm, depth (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3b14939ccae048e9bef16097ea81b41865a379320166168513976d93bdde9d94",
+        "pairId": "synthetic:h05-reach-three-quarter",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "3b14939ccae048e9bef16097ea81b41865a379320166168513976d93bdde9d94",
+        "sourceId": "h05-reach-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-three-quarter.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch"
+        ],
+        "title": "Reaching up, one arm (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:d1c399f0a411706c0199c7bae88d936500e3b4a1574e3430c1aa708fe1d91513",
+        "pairId": "synthetic:h05-reach-three-quarter",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "d1c399f0a411706c0199c7bae88d936500e3b4a1574e3430c1aa708fe1d91513",
+        "sourceId": "h05-reach-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-three-quarter-depth.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch",
+          "depth"
+        ],
+        "title": "Reaching up, one arm, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3dde615de484692e1b30f05c6612260ae4d3cee3f4e993480e5127b1fdcf3764",
+        "pairId": "synthetic:h05-reach-side",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "3dde615de484692e1b30f05c6612260ae4d3cee3f4e993480e5127b1fdcf3764",
+        "sourceId": "h05-reach-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-side.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch"
+        ],
+        "title": "Reaching up, one arm (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:80930896c2a1cef9e5b555bef1020e49fe81e9885439deb0fa0d110e437b20d9",
+        "pairId": "synthetic:h05-reach-side",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "80930896c2a1cef9e5b555bef1020e49fe81e9885439deb0fa0d110e437b20d9",
+        "sourceId": "h05-reach-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-side-depth.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch",
+          "depth"
+        ],
+        "title": "Reaching up, one arm, depth (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e4eb3a0941cea6244fb5ae1a0de8f5183c7b4d197f3901cd846ea9c80e6a5da9",
+        "pairId": "synthetic:h05-reach-high",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "e4eb3a0941cea6244fb5ae1a0de8f5183c7b4d197f3901cd846ea9c80e6a5da9",
+        "sourceId": "h05-reach-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-high.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch"
+        ],
+        "title": "Reaching up, one arm (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:8ca032fa5abc1afff4724ec658e9a20b3dda30a14b628607d62a0567d798c8a7",
+        "pairId": "synthetic:h05-reach-high",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "8ca032fa5abc1afff4724ec658e9a20b3dda30a14b628607d62a0567d798c8a7",
+        "sourceId": "h05-reach-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-high-depth.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch",
+          "depth"
+        ],
+        "title": "Reaching up, one arm, depth (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a69f8d4103d046e96cb6ae84c52fd88b6f9e853f259c31b9b83a192372d7ea54",
+        "pairId": "synthetic:h05-reach-low",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a69f8d4103d046e96cb6ae84c52fd88b6f9e853f259c31b9b83a192372d7ea54",
+        "sourceId": "h05-reach-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-low.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch"
+        ],
+        "title": "Reaching up, one arm (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h05-reach-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h05-reach-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:2d15cf8651a2ceed31020a021e36a5b9daaa424e04768ecbbab20c6265d8a3c5",
+        "pairId": "synthetic:h05-reach-low",
+        "poseGroupId": "synthetic:h05-reach",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "2d15cf8651a2ceed31020a021e36a5b9daaa424e04768ecbbab20c6265d8a3c5",
+        "sourceId": "h05-reach-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h05-reach-low-depth.png",
+        "tags": [
+          "reaching",
+          "standing",
+          "stretch",
+          "depth"
+        ],
+        "title": "Reaching up, one arm, depth (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:863ee961f8493673af37eb4d514d84e5583fbaa68b3cb571a699834c723605db",
+        "pairId": "synthetic:h06-crouch-front",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "863ee961f8493673af37eb4d514d84e5583fbaa68b3cb571a699834c723605db",
+        "sourceId": "h06-crouch-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-front.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert"
+        ],
+        "title": "Crouching, alert (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7ace22773479af8a38b8f39956f0c60eff12a4ca6dcae2ba24277c21e0cb2051",
+        "pairId": "synthetic:h06-crouch-front",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "7ace22773479af8a38b8f39956f0c60eff12a4ca6dcae2ba24277c21e0cb2051",
+        "sourceId": "h06-crouch-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-front-depth.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert",
+          "depth"
+        ],
+        "title": "Crouching, alert, depth (front)",
+        "view": "front"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:2ba493e8038f3ffc5bbeb6d873b1a7bafdd0fa4a12ac3e3cb1cba45b6804bc93",
+        "pairId": "synthetic:h06-crouch-three-quarter",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "2ba493e8038f3ffc5bbeb6d873b1a7bafdd0fa4a12ac3e3cb1cba45b6804bc93",
+        "sourceId": "h06-crouch-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-three-quarter.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert"
+        ],
+        "title": "Crouching, alert (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:32e28bb773e545855e7a877bf6e6f7a7c6de6f812dc5480b2f783b9ca892ed9c",
+        "pairId": "synthetic:h06-crouch-three-quarter",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "32e28bb773e545855e7a877bf6e6f7a7c6de6f812dc5480b2f783b9ca892ed9c",
+        "sourceId": "h06-crouch-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-three-quarter-depth.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert",
+          "depth"
+        ],
+        "title": "Crouching, alert, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:f046c67a41a89454bdb52b48640deb8a961721202da60b7b10c0780a83ba61cd",
+        "pairId": "synthetic:h06-crouch-side",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "f046c67a41a89454bdb52b48640deb8a961721202da60b7b10c0780a83ba61cd",
+        "sourceId": "h06-crouch-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-side.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert"
+        ],
+        "title": "Crouching, alert (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:241c462523a0ca2cd385b30c32483c095819d43bc903fa3ae21508f60b2997f6",
+        "pairId": "synthetic:h06-crouch-side",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "241c462523a0ca2cd385b30c32483c095819d43bc903fa3ae21508f60b2997f6",
+        "sourceId": "h06-crouch-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-side-depth.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert",
+          "depth"
+        ],
+        "title": "Crouching, alert, depth (side)",
+        "view": "side"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0d2f8997b9dc8bd930a93c6117263019729a737989874565d0675de99d99197a",
+        "pairId": "synthetic:h06-crouch-high",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "0d2f8997b9dc8bd930a93c6117263019729a737989874565d0675de99d99197a",
+        "sourceId": "h06-crouch-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-high.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert"
+        ],
+        "title": "Crouching, alert (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7b7304438fcce5102c8f5c9848a68555de3ff3747195e482579df22d692b9d12",
+        "pairId": "synthetic:h06-crouch-high",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "7b7304438fcce5102c8f5c9848a68555de3ff3747195e482579df22d692b9d12",
+        "sourceId": "h06-crouch-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-high-depth.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert",
+          "depth"
+        ],
+        "title": "Crouching, alert, depth (high angle)",
+        "view": "high"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0ae4f423bd1cd5b21fb66908b1dbddea705d1d398b478414bd5e4921ea5f16c7",
+        "pairId": "synthetic:h06-crouch-low",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "0ae4f423bd1cd5b21fb66908b1dbddea705d1d398b478414bd5e4921ea5f16c7",
+        "sourceId": "h06-crouch-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-low.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert"
+        ],
+        "title": "Crouching, alert (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/h06-crouch-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:h06-crouch-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:37f7652cf84b5f281132960dc7cd07042b54146d57768ef4cf36867749c653fe",
+        "pairId": "synthetic:h06-crouch-low",
+        "poseGroupId": "synthetic:h06-crouch",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "37f7652cf84b5f281132960dc7cd07042b54146d57768ef4cf36867749c653fe",
+        "sourceId": "h06-crouch-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/h06-crouch-low-depth.png",
+        "tags": [
+          "crouching",
+          "low",
+          "alert",
+          "depth"
+        ],
+        "title": "Crouching, alert, depth (low angle)",
+        "view": "low"
+      },
+      "width": 360
+    },
+    {
+      "file": "images/d01-stand-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:1c74a0f391e2edb7387887d989f74a64c52f4bf861b463d583cebdcaa1893728",
+        "pairId": "quadruped:d01-stand-front",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "1c74a0f391e2edb7387887d989f74a64c52f4bf861b463d583cebdcaa1893728",
+        "sourceId": "d01-stand-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-front.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral"
+        ],
+        "title": "Dog, standing square (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a1531878beae4e4c72b6999ece4783bf36f767977b43268f0cd7efd13ab34a4c",
+        "pairId": "quadruped:d01-stand-front",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "a1531878beae4e4c72b6999ece4783bf36f767977b43268f0cd7efd13ab34a4c",
+        "sourceId": "d01-stand-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-front-depth.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Dog, standing square, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:663adbbd9dd057f2beb8742800a6df5f905ed4b5bce403758679770408df0f63",
+        "pairId": "quadruped:d01-stand-three-quarter",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "663adbbd9dd057f2beb8742800a6df5f905ed4b5bce403758679770408df0f63",
+        "sourceId": "d01-stand-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-three-quarter.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral"
+        ],
+        "title": "Dog, standing square (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:4d3ec825eb4005d85201dc23d89fedc25a3872d4865a5f3c5cbd34576e7580c5",
+        "pairId": "quadruped:d01-stand-three-quarter",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "4d3ec825eb4005d85201dc23d89fedc25a3872d4865a5f3c5cbd34576e7580c5",
+        "sourceId": "d01-stand-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-three-quarter-depth.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Dog, standing square, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:2cdc83330d7283fa55e9158e5a741b57277874e9c661f66ed5da654a9955e69e",
+        "pairId": "quadruped:d01-stand-side",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "2cdc83330d7283fa55e9158e5a741b57277874e9c661f66ed5da654a9955e69e",
+        "sourceId": "d01-stand-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-side.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral"
+        ],
+        "title": "Dog, standing square (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a7539d3f4834dfcd8f26eb4bb8256b70af7fc0f46f33b2f28b7c30f22436f4d7",
+        "pairId": "quadruped:d01-stand-side",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "a7539d3f4834dfcd8f26eb4bb8256b70af7fc0f46f33b2f28b7c30f22436f4d7",
+        "sourceId": "d01-stand-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-side-depth.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Dog, standing square, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:8a3b6d63e23216829695fe00b512e487c8ae2ba201ba1d091b2464bb4fb0ac25",
+        "pairId": "quadruped:d01-stand-high",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "8a3b6d63e23216829695fe00b512e487c8ae2ba201ba1d091b2464bb4fb0ac25",
+        "sourceId": "d01-stand-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-high.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral"
+        ],
+        "title": "Dog, standing square (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7e83f21a19dd244c8f418c398dac4a0f58948075aac64db57be7aaef1de4f9d0",
+        "pairId": "quadruped:d01-stand-high",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "7e83f21a19dd244c8f418c398dac4a0f58948075aac64db57be7aaef1de4f9d0",
+        "sourceId": "d01-stand-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-high-depth.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Dog, standing square, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a3a4b0ef751f6c5a0e0e1ef2c4497743e43501b0db79862a8813ccefe667d9a4",
+        "pairId": "quadruped:d01-stand-low",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a3a4b0ef751f6c5a0e0e1ef2c4497743e43501b0db79862a8813ccefe667d9a4",
+        "sourceId": "d01-stand-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-low.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral"
+        ],
+        "title": "Dog, standing square (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d01-stand-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d01-stand-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0bc1a9995b6a90092a86c9b942e1db2f4161e49276e016c46e567256e1c5349a",
+        "pairId": "quadruped:d01-stand-low",
+        "poseGroupId": "quadruped:d01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "0bc1a9995b6a90092a86c9b942e1db2f4161e49276e016c46e567256e1c5349a",
+        "sourceId": "d01-stand-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d01-stand-low-depth.png",
+        "tags": [
+          "dog",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Dog, standing square, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0a2bc4164bfe7e4d424dca73b9746e7109c2aa312666138eb8d13bdae7bc2bca",
+        "pairId": "quadruped:d02-sit-front",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "0a2bc4164bfe7e4d424dca73b9746e7109c2aa312666138eb8d13bdae7bc2bca",
+        "sourceId": "d02-sit-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-front.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Dog, sitting (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:86547d6e3c2613da90a581889a62f4ca06cbbe9b7f7476fed2921e75685d02d2",
+        "pairId": "quadruped:d02-sit-front",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "86547d6e3c2613da90a581889a62f4ca06cbbe9b7f7476fed2921e75685d02d2",
+        "sourceId": "d02-sit-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-front-depth.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Dog, sitting, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:b070a656f0214b0b2f38d9e8c0d585aa1a7776f290a395a696dcaaa935a97bb2",
+        "pairId": "quadruped:d02-sit-three-quarter",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "b070a656f0214b0b2f38d9e8c0d585aa1a7776f290a395a696dcaaa935a97bb2",
+        "sourceId": "d02-sit-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-three-quarter.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Dog, sitting (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:5c0ec47f7b06f0dc03090cb6227210f4e86d2bc12d5d2fc329c35ded0ca151fd",
+        "pairId": "quadruped:d02-sit-three-quarter",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "5c0ec47f7b06f0dc03090cb6227210f4e86d2bc12d5d2fc329c35ded0ca151fd",
+        "sourceId": "d02-sit-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-three-quarter-depth.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Dog, sitting, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a4404e71f046edcd14a6ec63ed5425ff2288b202957f1ee0c158e0bd41259375",
+        "pairId": "quadruped:d02-sit-side",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a4404e71f046edcd14a6ec63ed5425ff2288b202957f1ee0c158e0bd41259375",
+        "sourceId": "d02-sit-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-side.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Dog, sitting (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0b1960fdd562390de5df0d675e762c0d6b8c3ff28fdfe329465a5370ac7514b2",
+        "pairId": "quadruped:d02-sit-side",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "0b1960fdd562390de5df0d675e762c0d6b8c3ff28fdfe329465a5370ac7514b2",
+        "sourceId": "d02-sit-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-side-depth.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Dog, sitting, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c0817ce0a0707399bd85e69686e8beeab5ad9e7159863cc702f955c3b5d071b1",
+        "pairId": "quadruped:d02-sit-high",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "c0817ce0a0707399bd85e69686e8beeab5ad9e7159863cc702f955c3b5d071b1",
+        "sourceId": "d02-sit-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-high.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Dog, sitting (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c658a5cf0d8c68d555417c28581e0c6d2399d40569963010f1865099a9930eaf",
+        "pairId": "quadruped:d02-sit-high",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "c658a5cf0d8c68d555417c28581e0c6d2399d40569963010f1865099a9930eaf",
+        "sourceId": "d02-sit-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-high-depth.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Dog, sitting, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:325477dee68301dcdbd821068ddb556ca36c9f77b3f5bbc66c9d42f523f8fc90",
+        "pairId": "quadruped:d02-sit-low",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "325477dee68301dcdbd821068ddb556ca36c9f77b3f5bbc66c9d42f523f8fc90",
+        "sourceId": "d02-sit-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-low.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Dog, sitting (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d02-sit-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d02-sit-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e75df877edb41eef160f475e4d3ea5b24a58c30780035f06e392dd64d56a56f1",
+        "pairId": "quadruped:d02-sit-low",
+        "poseGroupId": "quadruped:d02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "e75df877edb41eef160f475e4d3ea5b24a58c30780035f06e392dd64d56a56f1",
+        "sourceId": "d02-sit-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d02-sit-low-depth.png",
+        "tags": [
+          "dog",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Dog, sitting, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e4cd27e323a7ccbed81d29b4a04a592de8a2fe556a6d2837f015b33a42cc521c",
+        "pairId": "quadruped:d03-trot-front",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "e4cd27e323a7ccbed81d29b4a04a592de8a2fe556a6d2837f015b33a42cc521c",
+        "sourceId": "d03-trot-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-front.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement"
+        ],
+        "title": "Dog, trotting (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3526fb7e9338ce2f121dfd868d7c011335c2a7b7afe376cb0861338253e026c4",
+        "pairId": "quadruped:d03-trot-front",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "3526fb7e9338ce2f121dfd868d7c011335c2a7b7afe376cb0861338253e026c4",
+        "sourceId": "d03-trot-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-front-depth.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement",
+          "depth"
+        ],
+        "title": "Dog, trotting, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a7f6fb631af78d455ddfd52dec0ff68c277ec6cebcf865105944717f56c8a354",
+        "pairId": "quadruped:d03-trot-three-quarter",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a7f6fb631af78d455ddfd52dec0ff68c277ec6cebcf865105944717f56c8a354",
+        "sourceId": "d03-trot-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-three-quarter.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement"
+        ],
+        "title": "Dog, trotting (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a3aecb13b1930fd2ecf4b980db2da041b586c74387a813372ab196c939347daa",
+        "pairId": "quadruped:d03-trot-three-quarter",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "a3aecb13b1930fd2ecf4b980db2da041b586c74387a813372ab196c939347daa",
+        "sourceId": "d03-trot-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-three-quarter-depth.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement",
+          "depth"
+        ],
+        "title": "Dog, trotting, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a79d06404dedeb39e6f0f0ad66cd21e3da7f2f8b8033c651dd1d76fc90d41083",
+        "pairId": "quadruped:d03-trot-side",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a79d06404dedeb39e6f0f0ad66cd21e3da7f2f8b8033c651dd1d76fc90d41083",
+        "sourceId": "d03-trot-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-side.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement"
+        ],
+        "title": "Dog, trotting (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c1e5f83a498e405bb3d5ed1e2634073854f7e21f374bdfa2b39ae0f088d5d4d7",
+        "pairId": "quadruped:d03-trot-side",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "c1e5f83a498e405bb3d5ed1e2634073854f7e21f374bdfa2b39ae0f088d5d4d7",
+        "sourceId": "d03-trot-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-side-depth.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement",
+          "depth"
+        ],
+        "title": "Dog, trotting, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:aa4657f8f3318f295574213a0fb9f01b9aced04f3794eca1fec9d680f1eda710",
+        "pairId": "quadruped:d03-trot-high",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "aa4657f8f3318f295574213a0fb9f01b9aced04f3794eca1fec9d680f1eda710",
+        "sourceId": "d03-trot-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-high.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement"
+        ],
+        "title": "Dog, trotting (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:fe5ddac760d9d34ea5316bb796cb66c8b8f8972f4ac4b6d3bc5e9318199beaa4",
+        "pairId": "quadruped:d03-trot-high",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "fe5ddac760d9d34ea5316bb796cb66c8b8f8972f4ac4b6d3bc5e9318199beaa4",
+        "sourceId": "d03-trot-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-high-depth.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement",
+          "depth"
+        ],
+        "title": "Dog, trotting, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6880ebc06cf480c6872b1a849262a12e2eb3741a572fee3b9fb20ff2cb0c617b",
+        "pairId": "quadruped:d03-trot-low",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "6880ebc06cf480c6872b1a849262a12e2eb3741a572fee3b9fb20ff2cb0c617b",
+        "sourceId": "d03-trot-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-low.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement"
+        ],
+        "title": "Dog, trotting (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d03-trot-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d03-trot-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:88c6434f5008517a4b82bc1802d2d81ad238d1dc69f1aa8ffaf447dbc9da69e1",
+        "pairId": "quadruped:d03-trot-low",
+        "poseGroupId": "quadruped:d03-trot",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "88c6434f5008517a4b82bc1802d2d81ad238d1dc69f1aa8ffaf447dbc9da69e1",
+        "sourceId": "d03-trot-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d03-trot-low-depth.png",
+        "tags": [
+          "dog",
+          "trot",
+          "movement",
+          "depth"
+        ],
+        "title": "Dog, trotting, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c1425bbc33ba77f26ebbbdd37e69e4072dba9bfa160d9c6938eece78ea9b87ff",
+        "pairId": "quadruped:d04-down-front",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "c1425bbc33ba77f26ebbbdd37e69e4072dba9bfa160d9c6938eece78ea9b87ff",
+        "sourceId": "d04-down-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-front.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest"
+        ],
+        "title": "Dog, lying down (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:16ec0662b2c706ac25e824586c55648b653a41724472ee742675574284c2bd97",
+        "pairId": "quadruped:d04-down-front",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "16ec0662b2c706ac25e824586c55648b653a41724472ee742675574284c2bd97",
+        "sourceId": "d04-down-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-front-depth.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest",
+          "depth"
+        ],
+        "title": "Dog, lying down, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:31a06a21e79a1338a64be6243877a721c92d8a34029016497a7e603ce11fde4f",
+        "pairId": "quadruped:d04-down-three-quarter",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "31a06a21e79a1338a64be6243877a721c92d8a34029016497a7e603ce11fde4f",
+        "sourceId": "d04-down-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-three-quarter.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest"
+        ],
+        "title": "Dog, lying down (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:5740331ac7189c8f84c4e272b028ba33c6bf0b210f238082d1d5decc7467ea63",
+        "pairId": "quadruped:d04-down-three-quarter",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "5740331ac7189c8f84c4e272b028ba33c6bf0b210f238082d1d5decc7467ea63",
+        "sourceId": "d04-down-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-three-quarter-depth.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest",
+          "depth"
+        ],
+        "title": "Dog, lying down, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6d49cdc3912c6f3b358e8c8e931688a586afa182179614805df0d75872892ace",
+        "pairId": "quadruped:d04-down-side",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "6d49cdc3912c6f3b358e8c8e931688a586afa182179614805df0d75872892ace",
+        "sourceId": "d04-down-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-side.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest"
+        ],
+        "title": "Dog, lying down (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:4f7d22668b59ddd598d56bb848322950664a5c5a9e95d081bef69c4027f3bac1",
+        "pairId": "quadruped:d04-down-side",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "4f7d22668b59ddd598d56bb848322950664a5c5a9e95d081bef69c4027f3bac1",
+        "sourceId": "d04-down-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-side-depth.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest",
+          "depth"
+        ],
+        "title": "Dog, lying down, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:5cbac5e469cd286b2a373384eb0660d6711f23a96304f6fa48db7e2a953e2b8e",
+        "pairId": "quadruped:d04-down-high",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "5cbac5e469cd286b2a373384eb0660d6711f23a96304f6fa48db7e2a953e2b8e",
+        "sourceId": "d04-down-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-high.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest"
+        ],
+        "title": "Dog, lying down (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:bcf518f05bdd24a21365a105895b0a07bbc5b60c640588e990528868c3d8fa3b",
+        "pairId": "quadruped:d04-down-high",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "bcf518f05bdd24a21365a105895b0a07bbc5b60c640588e990528868c3d8fa3b",
+        "sourceId": "d04-down-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-high-depth.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest",
+          "depth"
+        ],
+        "title": "Dog, lying down, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:1979083a9cb038ab775c81c9eee87125991b13178a5c9ad75d661b333d958dc2",
+        "pairId": "quadruped:d04-down-low",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "1979083a9cb038ab775c81c9eee87125991b13178a5c9ad75d661b333d958dc2",
+        "sourceId": "d04-down-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-low.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest"
+        ],
+        "title": "Dog, lying down (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/d04-down-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:d04-down-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:d5308af9267c1b488614ca5a6cd9f475f8c0bf68c70d854ac389a46c548cc718",
+        "pairId": "quadruped:d04-down-low",
+        "poseGroupId": "quadruped:d04-down",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "d5308af9267c1b488614ca5a6cd9f475f8c0bf68c70d854ac389a46c548cc718",
+        "sourceId": "d04-down-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/d04-down-low-depth.png",
+        "tags": [
+          "dog",
+          "lying",
+          "rest",
+          "depth"
+        ],
+        "title": "Dog, lying down, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:f41617ee1e58cfb77b73d77aa035fa2b108dfa06a07d3964e75ed3d669ecad12",
+        "pairId": "quadruped:c01-stand-front",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "f41617ee1e58cfb77b73d77aa035fa2b108dfa06a07d3964e75ed3d669ecad12",
+        "sourceId": "c01-stand-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-front.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral"
+        ],
+        "title": "Cat, standing (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:8d51aba995fc0a7ea0f29193002e8566c9156f95cbb8218c547ec3d51a88a72d",
+        "pairId": "quadruped:c01-stand-front",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "8d51aba995fc0a7ea0f29193002e8566c9156f95cbb8218c547ec3d51a88a72d",
+        "sourceId": "c01-stand-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-front-depth.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Cat, standing, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:8eaaadb49f729fd3fbe09d0135fe57c6d1b3edffd57ce07fc9f285ce794aa6d2",
+        "pairId": "quadruped:c01-stand-three-quarter",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "8eaaadb49f729fd3fbe09d0135fe57c6d1b3edffd57ce07fc9f285ce794aa6d2",
+        "sourceId": "c01-stand-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-three-quarter.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral"
+        ],
+        "title": "Cat, standing (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a8eec5cb7b0316508f9490a933459ad0c37f3088f729d2f8c582356ac8e0f22b",
+        "pairId": "quadruped:c01-stand-three-quarter",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "a8eec5cb7b0316508f9490a933459ad0c37f3088f729d2f8c582356ac8e0f22b",
+        "sourceId": "c01-stand-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-three-quarter-depth.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Cat, standing, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:1d5919574b24656eb586e81ce04dc9543594e329af380802d0b79eecd186b00a",
+        "pairId": "quadruped:c01-stand-side",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "1d5919574b24656eb586e81ce04dc9543594e329af380802d0b79eecd186b00a",
+        "sourceId": "c01-stand-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-side.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral"
+        ],
+        "title": "Cat, standing (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:92f444e261fdea2652a6acd2fbc10e4317fa4b6cb9875bb9a1b2823e1312f5ba",
+        "pairId": "quadruped:c01-stand-side",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "92f444e261fdea2652a6acd2fbc10e4317fa4b6cb9875bb9a1b2823e1312f5ba",
+        "sourceId": "c01-stand-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-side-depth.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Cat, standing, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:a2033c70f81fa86169efb586e2e2930fe6d03b3176b3202a45c2dfcd3dd62434",
+        "pairId": "quadruped:c01-stand-high",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "a2033c70f81fa86169efb586e2e2930fe6d03b3176b3202a45c2dfcd3dd62434",
+        "sourceId": "c01-stand-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-high.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral"
+        ],
+        "title": "Cat, standing (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:16a785cbf9751fa7868a8271f4491fc0aa590f606f651688e01998112492b649",
+        "pairId": "quadruped:c01-stand-high",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "16a785cbf9751fa7868a8271f4491fc0aa590f606f651688e01998112492b649",
+        "sourceId": "c01-stand-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-high-depth.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Cat, standing, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:1ff635184ddc19c512aaa8b1fd25db2c1f54cdac3fbf863840c941b0802cdbf6",
+        "pairId": "quadruped:c01-stand-low",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "1ff635184ddc19c512aaa8b1fd25db2c1f54cdac3fbf863840c941b0802cdbf6",
+        "sourceId": "c01-stand-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-low.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral"
+        ],
+        "title": "Cat, standing (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c01-stand-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c01-stand-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c5e61b86703bf5356451dae7d56e4ec0ffb441fa96a60b957f55b042b02a0991",
+        "pairId": "quadruped:c01-stand-low",
+        "poseGroupId": "quadruped:c01-stand",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "c5e61b86703bf5356451dae7d56e4ec0ffb441fa96a60b957f55b042b02a0991",
+        "sourceId": "c01-stand-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c01-stand-low-depth.png",
+        "tags": [
+          "cat",
+          "standing",
+          "neutral",
+          "depth"
+        ],
+        "title": "Cat, standing, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6de41b5ef8b224fb171f6c655c4680ef3423cdf7cccdd89564e756d3eb52afb2",
+        "pairId": "quadruped:c02-sit-front",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "6de41b5ef8b224fb171f6c655c4680ef3423cdf7cccdd89564e756d3eb52afb2",
+        "sourceId": "c02-sit-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-front.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Cat, sitting upright (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:5d463f50c27ce2a027ee8af246912f1e33ec2273cf319b5b4fac1743d19ef610",
+        "pairId": "quadruped:c02-sit-front",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "5d463f50c27ce2a027ee8af246912f1e33ec2273cf319b5b4fac1743d19ef610",
+        "sourceId": "c02-sit-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-front-depth.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Cat, sitting upright, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7d674505fb83b1f65a54f85c92df47726d5ab1696215db84bd89d049404ccc44",
+        "pairId": "quadruped:c02-sit-three-quarter",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "7d674505fb83b1f65a54f85c92df47726d5ab1696215db84bd89d049404ccc44",
+        "sourceId": "c02-sit-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-three-quarter.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Cat, sitting upright (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0a26f274456164d0b105e721a9f5d2449078b83f5f0a509a9a55d5006503796a",
+        "pairId": "quadruped:c02-sit-three-quarter",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "0a26f274456164d0b105e721a9f5d2449078b83f5f0a509a9a55d5006503796a",
+        "sourceId": "c02-sit-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-three-quarter-depth.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Cat, sitting upright, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c6d6b0c898fe371a1e7dadd470459309f2135d339a126321b899ef0ae84243af",
+        "pairId": "quadruped:c02-sit-side",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "c6d6b0c898fe371a1e7dadd470459309f2135d339a126321b899ef0ae84243af",
+        "sourceId": "c02-sit-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-side.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Cat, sitting upright (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:b52080a63322d5c030955874a0862daed8b77666e8d21f4ef106c34ea1a568da",
+        "pairId": "quadruped:c02-sit-side",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "b52080a63322d5c030955874a0862daed8b77666e8d21f4ef106c34ea1a568da",
+        "sourceId": "c02-sit-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-side-depth.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Cat, sitting upright, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e20e2612807379a19035279c22d7fa015873d4c3291a1ac5b128ceb9a5677a69",
+        "pairId": "quadruped:c02-sit-high",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "e20e2612807379a19035279c22d7fa015873d4c3291a1ac5b128ceb9a5677a69",
+        "sourceId": "c02-sit-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-high.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Cat, sitting upright (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c9416258fb0a8e3b4d6b910c57af1289e51714b1514312a24a12fb015986819e",
+        "pairId": "quadruped:c02-sit-high",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "c9416258fb0a8e3b4d6b910c57af1289e51714b1514312a24a12fb015986819e",
+        "sourceId": "c02-sit-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-high-depth.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Cat, sitting upright, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:482e2550b3f600f8d7ab1b2c70a3bdfcb30414eacc0b5cdca3da8ca2fe7dccef",
+        "pairId": "quadruped:c02-sit-low",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "482e2550b3f600f8d7ab1b2c70a3bdfcb30414eacc0b5cdca3da8ca2fe7dccef",
+        "sourceId": "c02-sit-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-low.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive"
+        ],
+        "title": "Cat, sitting upright (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c02-sit-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c02-sit-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6f04ce1d0602f469c8ba6c051cedce000abcd45c67b63e070ceb2806ea1b67fa",
+        "pairId": "quadruped:c02-sit-low",
+        "poseGroupId": "quadruped:c02-sit",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "6f04ce1d0602f469c8ba6c051cedce000abcd45c67b63e070ceb2806ea1b67fa",
+        "sourceId": "c02-sit-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c02-sit-low-depth.png",
+        "tags": [
+          "cat",
+          "sitting",
+          "attentive",
+          "depth"
+        ],
+        "title": "Cat, sitting upright, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:d66ca8cd4ec35e96bf40130affcb8e2c6c0aef476b6e7aa8e94273178d72477f",
+        "pairId": "quadruped:c03-stretch-front",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "d66ca8cd4ec35e96bf40130affcb8e2c6c0aef476b6e7aa8e94273178d72477f",
+        "sourceId": "c03-stretch-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-front.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow"
+        ],
+        "title": "Cat, stretching (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:99848327f3b652b98257d458601b4f418349cda20e85e327d0c0ecf28db0f108",
+        "pairId": "quadruped:c03-stretch-front",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "99848327f3b652b98257d458601b4f418349cda20e85e327d0c0ecf28db0f108",
+        "sourceId": "c03-stretch-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-front-depth.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow",
+          "depth"
+        ],
+        "title": "Cat, stretching, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:64229222bad9bcaed763b8a92fc5aeb1cc118450f6a9b2c8dced58495cb42859",
+        "pairId": "quadruped:c03-stretch-three-quarter",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "64229222bad9bcaed763b8a92fc5aeb1cc118450f6a9b2c8dced58495cb42859",
+        "sourceId": "c03-stretch-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-three-quarter.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow"
+        ],
+        "title": "Cat, stretching (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:47f6362e637f635c3cb2fff239a7fc4e476ee9ca6d4a428e86d4c5e0e1ab8069",
+        "pairId": "quadruped:c03-stretch-three-quarter",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "47f6362e637f635c3cb2fff239a7fc4e476ee9ca6d4a428e86d4c5e0e1ab8069",
+        "sourceId": "c03-stretch-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-three-quarter-depth.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow",
+          "depth"
+        ],
+        "title": "Cat, stretching, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:ac2003ee88a1c1c1deede143da8e333ffe567b76d451313ab2d5b8bd2585d55b",
+        "pairId": "quadruped:c03-stretch-side",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "ac2003ee88a1c1c1deede143da8e333ffe567b76d451313ab2d5b8bd2585d55b",
+        "sourceId": "c03-stretch-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-side.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow"
+        ],
+        "title": "Cat, stretching (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:8ebc4dd9bbeeaf4d943c6096f5effda1e62e6482f56c6906fb35dfe9cef69202",
+        "pairId": "quadruped:c03-stretch-side",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "8ebc4dd9bbeeaf4d943c6096f5effda1e62e6482f56c6906fb35dfe9cef69202",
+        "sourceId": "c03-stretch-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-side-depth.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow",
+          "depth"
+        ],
+        "title": "Cat, stretching, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:1aeeef27016811607b5bd162609c40ff39d8d4043440190e40a40f14bbc3ce24",
+        "pairId": "quadruped:c03-stretch-high",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "1aeeef27016811607b5bd162609c40ff39d8d4043440190e40a40f14bbc3ce24",
+        "sourceId": "c03-stretch-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-high.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow"
+        ],
+        "title": "Cat, stretching (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:9712046222bdafe7b3fb82b01aab38153eace8675aa045b5b840fbf0ceea3477",
+        "pairId": "quadruped:c03-stretch-high",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "9712046222bdafe7b3fb82b01aab38153eace8675aa045b5b840fbf0ceea3477",
+        "sourceId": "c03-stretch-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-high-depth.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow",
+          "depth"
+        ],
+        "title": "Cat, stretching, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:820d1530c6467bcd8ae77f9b44867461d0a22fee72cfa6e1e9c0f8d4d2eec829",
+        "pairId": "quadruped:c03-stretch-low",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "820d1530c6467bcd8ae77f9b44867461d0a22fee72cfa6e1e9c0f8d4d2eec829",
+        "sourceId": "c03-stretch-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-low.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow"
+        ],
+        "title": "Cat, stretching (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c03-stretch-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c03-stretch-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:ab90a3237578eb74b17fcedee5e60f212f92c6e877f64b73b073f494e405d0fb",
+        "pairId": "quadruped:c03-stretch-low",
+        "poseGroupId": "quadruped:c03-stretch",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "ab90a3237578eb74b17fcedee5e60f212f92c6e877f64b73b073f494e405d0fb",
+        "sourceId": "c03-stretch-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c03-stretch-low-depth.png",
+        "tags": [
+          "cat",
+          "stretch",
+          "play bow",
+          "depth"
+        ],
+        "title": "Cat, stretching, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-front.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-front",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:9a78ee02471207547bd5a6f74df4fb24fa9bf0f6d9c13a1a1627cec4a6d8014a",
+        "pairId": "quadruped:c04-stalk-front",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "9a78ee02471207547bd5a6f74df4fb24fa9bf0f6d9c13a1a1627cec4a6d8014a",
+        "sourceId": "c04-stalk-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-front.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low"
+        ],
+        "title": "Cat, stalking (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-front-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-front-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:87177465b0a8fd93f8f39196a1916756452e6fd520cc326730bae55ab997ec79",
+        "pairId": "quadruped:c04-stalk-front",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "87177465b0a8fd93f8f39196a1916756452e6fd520cc326730bae55ab997ec79",
+        "sourceId": "c04-stalk-front",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-front-depth.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low",
+          "depth"
+        ],
+        "title": "Cat, stalking, depth (front)",
+        "view": "front"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-three-quarter.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-three-quarter",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e18ba5ce461f060137428c3ed7d0ebf60eff41d61856b17dff8b028aeb0cbd2a",
+        "pairId": "quadruped:c04-stalk-three-quarter",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "e18ba5ce461f060137428c3ed7d0ebf60eff41d61856b17dff8b028aeb0cbd2a",
+        "sourceId": "c04-stalk-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-three-quarter.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low"
+        ],
+        "title": "Cat, stalking (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-three-quarter-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-three-quarter-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:f608e061c5a1c27b9c296bfd12e095e20635d12a1c15340c87c4a6ae8a561a04",
+        "pairId": "quadruped:c04-stalk-three-quarter",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "f608e061c5a1c27b9c296bfd12e095e20635d12a1c15340c87c4a6ae8a561a04",
+        "sourceId": "c04-stalk-three-quarter",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-three-quarter-depth.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low",
+          "depth"
+        ],
+        "title": "Cat, stalking, depth (three-quarter)",
+        "view": "three-quarter"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-side.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-side",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:b6cba61657b8b0b912e180063785a381d996dfd5e00a4ab273531e612a301239",
+        "pairId": "quadruped:c04-stalk-side",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "b6cba61657b8b0b912e180063785a381d996dfd5e00a4ab273531e612a301239",
+        "sourceId": "c04-stalk-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-side.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low"
+        ],
+        "title": "Cat, stalking (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-side-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-side-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:0ccf4413379fac8a9d0430c3611c9c4372b7a798fa901c05ebd7193bc3ca20c9",
+        "pairId": "quadruped:c04-stalk-side",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "0ccf4413379fac8a9d0430c3611c9c4372b7a798fa901c05ebd7193bc3ca20c9",
+        "sourceId": "c04-stalk-side",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-side-depth.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low",
+          "depth"
+        ],
+        "title": "Cat, stalking, depth (side)",
+        "view": "side"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-high.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-high",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7bf49ebf1b47e13bd8b98c41a12d7b701c563ba474c1638ee8bbdd69619f1e6f",
+        "pairId": "quadruped:c04-stalk-high",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "7bf49ebf1b47e13bd8b98c41a12d7b701c563ba474c1638ee8bbdd69619f1e6f",
+        "sourceId": "c04-stalk-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-high.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low"
+        ],
+        "title": "Cat, stalking (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-high-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-high-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:2d0eac87720cbd0bfd3c4459d8e6376fdd7db5906e9f8033a0aa56f1bb6e4582",
+        "pairId": "quadruped:c04-stalk-high",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "2d0eac87720cbd0bfd3c4459d8e6376fdd7db5906e9f8033a0aa56f1bb6e4582",
+        "sourceId": "c04-stalk-high",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-high-depth.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low",
+          "depth"
+        ],
+        "title": "Cat, stalking, depth (high angle)",
+        "view": "high"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-low.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-low",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6bd017e000667cb1ba46e24f18e4f263c4d84f8ca1e278651ed647d6ffd433da",
+        "pairId": "quadruped:c04-stalk-low",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "pose",
+        "schemaVersion": 1,
+        "sha256": "6bd017e000667cb1ba46e24f18e4f263c4d84f8ca1e278651ed647d6ffd433da",
+        "sourceId": "c04-stalk-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-low.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low"
+        ],
+        "title": "Cat, stalking (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/c04-stalk-low-depth.png",
+      "height": 480,
+      "reference": {
+        "anatomy": "feline",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:c04-stalk-low-depth",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c8dcb5193de65b873c3cd40d08b0f8088d3d3ffa9eac35fefdb705e20887c8d0",
+        "pairId": "quadruped:c04-stalk-low",
+        "poseGroupId": "quadruped:c04-stalk",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "depth",
+        "schemaVersion": 1,
+        "sha256": "c8dcb5193de65b873c3cd40d08b0f8088d3d3ffa9eac35fefdb705e20887c8d0",
+        "sourceId": "c04-stalk-low",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/c04-stalk-low-depth.png",
+        "tags": [
+          "cat",
+          "stalking",
+          "low",
+          "depth"
+        ],
+        "title": "Cat, stalking, depth (low angle)",
+        "view": "low"
+      },
+      "width": 480
+    },
+    {
+      "file": "images/expression-neutral.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:expression-neutral",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:047228aa4df05cf1fbf35310b5a880cc18ab2d2f8fd24b10470340ed0b05c07a",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "expression",
+        "schemaVersion": 1,
+        "sha256": "047228aa4df05cf1fbf35310b5a880cc18ab2d2f8fd24b10470340ed0b05c07a",
+        "sourceId": "expression-neutral",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/expression-neutral.png",
+        "tags": [
+          "face",
+          "neutral"
+        ],
+        "title": "Neutral",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/expression-joy.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:expression-joy",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c85f899cbde993349052a4bf061b193b5966efa0eb964333076aa663ebb7c0a6",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "expression",
+        "schemaVersion": 1,
+        "sha256": "c85f899cbde993349052a4bf061b193b5966efa0eb964333076aa663ebb7c0a6",
+        "sourceId": "expression-joy",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/expression-joy.png",
+        "tags": [
+          "face",
+          "joy"
+        ],
+        "title": "Open smile",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/expression-surprise.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:expression-surprise",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:dcece9b51eee5fed91f907e7090b1c86a13d7c2a1eddd2a2ed3323cc21727134",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "expression",
+        "schemaVersion": 1,
+        "sha256": "dcece9b51eee5fed91f907e7090b1c86a13d7c2a1eddd2a2ed3323cc21727134",
+        "sourceId": "expression-surprise",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/expression-surprise.png",
+        "tags": [
+          "face",
+          "surprise"
+        ],
+        "title": "Surprise",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/expression-worry.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:expression-worry",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3e5652e1fb2b8e07fdf16ff3d04f83efd8d242bb3bdbabafb0f060417d9d411f",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "expression",
+        "schemaVersion": 1,
+        "sha256": "3e5652e1fb2b8e07fdf16ff3d04f83efd8d242bb3bdbabafb0f060417d9d411f",
+        "sourceId": "expression-worry",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/expression-worry.png",
+        "tags": [
+          "face",
+          "worry"
+        ],
+        "title": "Worry",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/expression-anger.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:expression-anger",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:be04dce57a6a860f88c0fad3bd8f8e544a763c789c330396cef2f523c756df4b",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "expression",
+        "schemaVersion": 1,
+        "sha256": "be04dce57a6a860f88c0fad3bd8f8e544a763c789c330396cef2f523c756df4b",
+        "sourceId": "expression-anger",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/expression-anger.png",
+        "tags": [
+          "face",
+          "anger"
+        ],
+        "title": "Anger",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/costume-courier.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:costume-courier",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3ebb7e82a5000f53c6ab45ce76e4a45b37038127a29ee2da9650f5abf22e701a",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "costume",
+        "schemaVersion": 1,
+        "sha256": "3ebb7e82a5000f53c6ab45ce76e4a45b37038127a29ee2da9650f5abf22e701a",
+        "sourceId": "costume-courier",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/costume-courier.png",
+        "tags": [
+          "jacket",
+          "trousers",
+          "strap"
+        ],
+        "title": "Courier jacket and trousers",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/costume-cloak.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:costume-cloak",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:78f09975af2e8bd81af4c904882a53fb6cdf322ccb309b4b6e489e87d134fc95",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "costume",
+        "schemaVersion": 1,
+        "sha256": "78f09975af2e8bd81af4c904882a53fb6cdf322ccb309b4b6e489e87d134fc95",
+        "sourceId": "costume-cloak",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/costume-cloak.png",
+        "tags": [
+          "cloak",
+          "hood",
+          "travel"
+        ],
+        "title": "Hooded travel cloak",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/costume-workwear.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "human",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:costume-workwear",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:7246e7ef2a6fb208c30d5cf68be44feba6c800056897bf803a9fc3a4f03c894a",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "costume",
+        "schemaVersion": 1,
+        "sha256": "7246e7ef2a6fb208c30d5cf68be44feba6c800056897bf803a9fc3a4f03c894a",
+        "sourceId": "costume-workwear",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/costume-workwear.png",
+        "tags": [
+          "overalls",
+          "shirt",
+          "work"
+        ],
+        "title": "Work shirt and overalls",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/costume-harness.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "canine",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "quadruped:costume-harness",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:5cc568575e8c6da95b669b3c83e984f10d81a08864cb8b0201cb0aafce636617",
+        "provider": "quadruped",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "costume",
+        "schemaVersion": 1,
+        "sha256": "5cc568575e8c6da95b669b3c83e984f10d81a08864cb8b0201cb0aafce636617",
+        "sourceId": "costume-harness",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/costume-harness.png",
+        "tags": [
+          "dog",
+          "harness",
+          "vest"
+        ],
+        "title": "Dog service harness",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/style-flat.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "not-applicable",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:style-flat",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:e94177d13e9518c67a5614bf2744774f4888af683c7c65819b1c5be458582a09",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "style",
+        "schemaVersion": 1,
+        "sha256": "e94177d13e9518c67a5614bf2744774f4888af683c7c65819b1c5be458582a09",
+        "sourceId": "style-flat",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/style-flat.png",
+        "tags": [
+          "rendering",
+          "flat"
+        ],
+        "title": "Flat two-tone",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/style-soft.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "not-applicable",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:style-soft",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:3b946efa6792e2a93553ac9ec44cf339e7ec689a61586f96255887a3dc34ffbd",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "style",
+        "schemaVersion": 1,
+        "sha256": "3b946efa6792e2a93553ac9ec44cf339e7ec689a61586f96255887a3dc34ffbd",
+        "sourceId": "style-soft",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/style-soft.png",
+        "tags": [
+          "rendering",
+          "soft"
+        ],
+        "title": "Soft gradient",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/style-hatch.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "not-applicable",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:style-hatch",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:c8b1bbe4203fdf7588e1e0a9660c38bce184a3e18ee8a1419352f05bb81944e6",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "style",
+        "schemaVersion": 1,
+        "sha256": "c8b1bbe4203fdf7588e1e0a9660c38bce184a3e18ee8a1419352f05bb81944e6",
+        "sourceId": "style-hatch",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/style-hatch.png",
+        "tags": [
+          "rendering",
+          "hatch"
+        ],
+        "title": "Ink hatching",
+        "view": "unspecified"
+      },
+      "width": 400
+    },
+    {
+      "file": "images/style-halftone.png",
+      "height": 400,
+      "reference": {
+        "anatomy": "not-applicable",
+        "attribution": "DexPose synthetic fixtures",
+        "id": "synthetic:style-halftone",
+        "licenseStatus": "public-domain",
+        "licenseText": "CC0 1.0 Universal. Original synthetic artwork made for DexPose.",
+        "localAssetId": "sha256:6ae14a90076cbc5098c96bd5f4f1585f84bafb4c2b84c33d47801d5464e5c05e",
+        "provider": "synthetic",
+        "retrievedAt": "2026-12-25T00:00:00Z",
+        "role": "style",
+        "schemaVersion": 1,
+        "sha256": "6ae14a90076cbc5098c96bd5f4f1585f84bafb4c2b84c33d47801d5464e5c05e",
+        "sourceId": "style-halftone",
+        "sourceUrl": "https://github.com/westkitty/DexPose/blob/main/fixtures/images/style-halftone.png",
+        "tags": [
+          "rendering",
+          "halftone"
+        ],
+        "title": "Halftone print",
+        "view": "unspecified"
+      },
+      "width": 400
+    }
+  ],
+  "schemaVersion": 1
+}

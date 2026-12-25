@@ -1,0 +1,33 @@
+{
+  "name": "dexpose",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first reference composition workbench for recurring characters.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24.3"
+  },
+  "scripts": {
+    "start": "node src/cli.ts serve --open",
+    "serve": "node src/cli.ts serve",
+    "mcp": "node src/cli.ts mcp",
+    "probe": "node src/cli.ts probe",
+    "fixtures": "node src/synth/generate.ts",
+    "build:demo": "node src/server/build-demo.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/node/*.test.ts\"",
+    "test:e2e": "node --test \"tests/e2e/*.test.ts\"",
+    "check": "npm run typecheck && npm test && python3 -m unittest discover -s tests"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2"
+  }
+}

@@ -9,3 +9,6 @@ node_modules/
 dist/
 dist-pages/
 coverage/
+
+# DexPose private workspace: identities, projects, cache, exports
+workspace/

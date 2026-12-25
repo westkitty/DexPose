@@ -1,0 +1,49 @@
+{
+  "approval": {
+    "approvedAt": "2026-12-25T00:00:00Z",
+    "approvedBy": "Synthetic fixture generator",
+    "eventId": "synthetic-approval-fixture-courier-1",
+    "revision": 1,
+    "status": "approved"
+  },
+  "displayName": "Tamsin Quill",
+  "identity": {
+    "anatomy": "human",
+    "approvalEventId": "synthetic-approval-fixture-courier-1",
+    "approvedRevision": 1,
+    "forbiddenChanges": [
+      "add a beard",
+      "change the limb color"
+    ],
+    "id": "fixture-courier",
+    "locks": [
+      "Teal torso with ochre limbs",
+      "Long neck and small head"
+    ],
+    "referenceHashes": [
+      "38d56022b4d9de2227f357a12c1bda2ccc223b6b9c52bc3da75b6a26bcf781ab",
+      "d3dc30ca546deda11c9aff2459e5d90bd5f59e2e351a1056f2acd506ddb57c87"
+    ]
+  },
+  "kind": "dexpose.identity-manifest",
+  "references": [
+    {
+      "anatomy": "human",
+      "attribution": "DexPose synthetic fixtures",
+      "file": "front.png",
+      "licenseStatus": "public-domain",
+      "sha256": "38d56022b4d9de2227f357a12c1bda2ccc223b6b9c52bc3da75b6a26bcf781ab",
+      "view": "front"
+    },
+    {
+      "anatomy": "human",
+      "attribution": "DexPose synthetic fixtures",
+      "file": "side.png",
+      "licenseStatus": "public-domain",
+      "sha256": "d3dc30ca546deda11c9aff2459e5d90bd5f59e2e351a1056f2acd506ddb57c87",
+      "view": "side"
+    }
+  ],
+  "schemaVersion": 1,
+  "synthetic": true
+}
