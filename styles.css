@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #142d28;
+  background: #f5f4ed;
+  line-height: 1.55;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+:focus-visible { outline: 3px solid #b34b14; outline-offset: 4px; }
+
+.skip-link {
+  position: absolute;
+  inset: 0 auto auto 1rem;
+  z-index: 1;
+  transform: translateY(-120%);
+  padding: .6rem 1rem;
+  color: #142d28;
+  background: #fff;
+}
+.skip-link:focus { transform: translateY(.75rem); }
+
+.container { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+.hero { background: #142d28; color: #f5f4ed; padding-block: clamp(3rem, 10vw, 8rem); }
+.hero :focus-visible { outline-color: #ffcc91; }
+.eyebrow { color: #bee0b3; margin: 0 0 1rem; font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.1; }
+h1 { margin: 0; font-size: clamp(1.5rem, 7.6vw, 5.5rem); overflow-wrap: anywhere; }
+.purpose { margin: .8rem 0 1.8rem; font-size: clamp(1.05rem, 3vw, 1.6rem); overflow-wrap: anywhere; }
+.setup-link { color: #bee0b3; font-weight: 650; text-underline-offset: .25em; }
+.setup-link span { margin-inline-start: .4em; }
+
+#setup { padding-block: clamp(2rem, 6vw, 4.5rem); }
+h2 { margin: 0 0 1.5rem; font-size: clamp(1.8rem, 5vw, 3.1rem); }
+.checklist { list-style: none; margin: 0; padding: 0; border-top: 1px solid #b4beb4; }
+.checklist li { border-bottom: 1px solid #b4beb4; }
+.checklist label { display: flex; gap: 1rem; padding: 1rem .4rem; cursor: pointer; }
+.checklist input { flex: none; width: 1.2rem; height: 1.2rem; margin: .15rem 0 0; accent-color: #286343; }
+.checklist strong { display: block; }
+.checklist label span span { color: #40574e; }
+.progress { margin: 1.25rem 0 0; font-weight: 650; }
+.progress:empty { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
