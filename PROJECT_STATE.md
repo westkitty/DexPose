@@ -1,6 +1,6 @@
 # Project state — DexPose
 
-Updated 2026-12-25 | Revision 2
+Updated 2026-12-26 | Revision 3
 Repository: https://github.com/westkitty/DexPose (public)
 Owner: westkitty | Default branch: main
 Live URL: none. Nothing is deployed.
@@ -10,7 +10,7 @@ Protected invariants: private identity assets outside Git; no private upstream q
 
 ## Status
 
-Version 0.1.0 is built and awaiting review on `feat/local-reference-workbench`. The static starter has been replaced by the workbench.
+Version 0.1.0 is on `main`, merged in [westkitty/DexPose#1](https://github.com/westkitty/DexPose/pull/1). The static starter has been replaced by the workbench.
 
 | Phase | Status | What remains |
 | --- | --- | --- |
