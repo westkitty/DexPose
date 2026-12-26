@@ -1,4 +1,4 @@
-name: Validate template
+name: Validate
 
 'on': [push, pull_request]
 
@@ -14,3 +14,26 @@ jobs:
           persist-credentials: false
       - name: Run validation tests
         run: python3 -m unittest discover -s tests -v
+
+  node:
+    name: Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [24, 26]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=high
+      - run: npm run typecheck
+      - run: npm test
+      # Uses the Chrome that ships with the runner. All providers are local mocks.
+      - run: npm run test:e2e
+      - run: npm run build:demo

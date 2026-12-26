@@ -25,3 +25,33 @@ Add a record when you verify a change. Capture the exact commit and target envir
 | Known limitations | This local record covers a Chrome run with emulated viewport sizes. Capture hosted and project-board verification for each repository separately. |
 
 A repository created from this template starts with its own unverified configuration. Record the first validation run, browser preview, and any live deployment for that repository using the fields above.
+
+## Local reference workbench, version 0.1.0
+
+| Field | Record |
+| --- | --- |
+| Date | 2026-12-25 (America/Detroit) |
+| Change | Phases 0–8 of the [plan](docs/DEXPOSE_PLAN.md), at commit `a2c5e4e4cb7d8edeb18e21ee3f1bdb0c310fca07` |
+| Environment | macOS 27.2.1 arm64, Node 26.13.0, Python 3.15.2, Chrome 159.0.8154.113 |
+
+| Check | Command or steps | Result |
+| --- | --- | --- |
+| Baseline before changes | `python3 -m unittest discover -s tests -v` | PASS, 8 tests |
+| Clean checkout | `git clone`, `npm ci --ignore-scripts`, then the next four rows in the clone | PASS |
+| Types, unit and repository tests | `npm run check` | PASS, 64 Node tests and 9 Python tests |
+| Browser tests | `npm run test:e2e` | PASS, 10 tests: full journey, keyboard only, 320, 390, 768 and 1440 px, reduced motion, axe WCAG 2.2 AA rules |
+| Dependencies | `npm audit`, `tests/node/dependencies.test.ts` | PASS, 0 known vulnerabilities. Runtime packages are MIT, ISC or BSD. axe-core is MPL-2.0 and used only in tests |
+| Public demo | `npm run build:demo` | PASS, 181 files. Tested under a sub-path with no requests to other hosts |
+| Secrets | `gitleaks protect --staged` | PASS, no leaks found |
+| **Live** gallery probe | `npm run probe` | PASS. Handshake, 8 tool schemas, a search, one pose and its depth map. [Record](docs/evidence/2026-12-25-gallery-probe.json) |
+| **Live** gallery in the workbench | Searched “standing”, “wolf cut” and “denim jacket”, then exported a packet | PASS. Restricted images were linked and the CC0 portrait was included. `shasum -a 256 -c` and `verify-packet` passed |
+| **Live** agent clients | Claude Code 2.1.352 and codex-cli 0.165.0 called the tools on a synthetic workspace | PASS. Both returned the same reference and packet digest |
+| Agent client: Antigravity | Installed, but needs a change to its global settings | NOT RUN |
+| ComfyUI adapter | Mock server in `tests/node/service.test.ts` | PASS against the mock only. NOT RUN against a real ComfyUI |
+| Real private characters | Needs the owner's authorization | NOT RUN |
+| Safari, Firefox, phones, screen readers | — | NOT RUN |
+| Pages deployment | Needs the owner's authorization. Pages is off, and the two earlier automatic runs on `main` failed for that reason | NOT RUN |
+
+Defects found by these checks and fixed before the commit: a private name split by a space passed the search guard, packet export ignored the read-only mode for agents, a full cache deleted files before refusing a new one, and keyboard focus was lost after closing a dialog.
+
+Hosted results are in the checks on the pull request.

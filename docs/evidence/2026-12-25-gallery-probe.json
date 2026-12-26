@@ -1,0 +1,521 @@
+{
+  "probedAt": "2026-12-25T23:10:30.039Z",
+  "endpoint": "https://ai-pose-gallery.anhao.app/mcp",
+  "serverName": "ai-pose-gallery-mcp",
+  "serverVersion": "1.0.0",
+  "protocolVersion": "2025-11-25",
+  "tools": [
+    {
+      "name": "get_gallery_stats",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_characters",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search keywords in Chinese or English (e.g. \"旗袍\", \"swimsuit white\", \"JK\", \"cyberpunk\")."
+          },
+          "category": {
+            "type": "string",
+            "description": "Category name in Chinese or English (e.g. \"纯欲辣妹\", \"泳装度假\", \"国风雅韵\", \"甜美少女\")."
+          },
+          "style": {
+            "type": "string",
+            "enum": [
+              "写实",
+              "二次元",
+              "realistic",
+              "anime"
+            ],
+            "description": "Filter by art style (photorealistic or anime illustration)."
+          },
+          "gender": {
+            "type": "string",
+            "enum": [
+              "女",
+              "男",
+              "female",
+              "male"
+            ],
+            "description": "Filter by character gender."
+          },
+          "random": {
+            "type": "boolean",
+            "description": "If true, return random matching cards instead of sequential order."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 6,
+            "description": "Number of results to return (default 6, max 20)."
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0,
+            "description": "Pagination offset (ignored when random=true)."
+          },
+          "include_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "If true, attach WebP thumbnail image blocks (up to 4) for visual inspection."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_poses",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keywords in Chinese or English (e.g. \"坐姿\", \"sitting\", \"standing back\", \"P001\")."
+          },
+          "system": {
+            "type": "string",
+            "description": "Pose system (e.g. \"全身单人・标准系\", \"上半身单人\")."
+          },
+          "category": {
+            "type": "string",
+            "description": "Pose category (e.g. \"站姿\", \"坐姿\", \"前倾\", \"回头\")."
+          },
+          "angle": {
+            "type": "string",
+            "enum": [
+              "正面",
+              "斜侧",
+              "侧面",
+              "俯视",
+              "仰视",
+              "front",
+              "three-quarter",
+              "side",
+              "high",
+              "low"
+            ],
+            "description": "Camera angle filter."
+          },
+          "use_depth": {
+            "type": "boolean",
+            "default": false,
+            "description": "If true, set primary image_url to the Depth Map (ideal for ControlNet Depth). Both mannequin_url and depth_url are always included."
+          },
+          "include_nsfw": {
+            "type": "boolean",
+            "default": false,
+            "description": "Set true only for lawful 18+ adult art reference (disabled by default)."
+          },
+          "random": {
+            "type": "boolean",
+            "description": "Return random matching poses."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 6
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0
+          },
+          "include_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "If true, attach up to 4 thumbnail image blocks for visual inspection."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_costumes",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keywords in Chinese or English (e.g. \"denim jacket\", \"汉服\", \"sailor\", \"tweed\", \"dress\")."
+          },
+          "tier": {
+            "type": "string",
+            "enum": [
+              "现实",
+              "二次元",
+              "realistic",
+              "anime"
+            ],
+            "description": "Filter by realistic or anime outfits."
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "gia-real",
+              "gia-anime",
+              "shisei",
+              "charadb"
+            ],
+            "description": "Filter by specific costume dataset source."
+          },
+          "category": {
+            "type": "string",
+            "description": "Category name (e.g. \"春季穿搭\", \"中国历代\", \"制服与校园风\")."
+          },
+          "include_nsfw": {
+            "type": "boolean",
+            "default": false,
+            "description": "Include adult lingerie/sexy categories (false by default)."
+          },
+          "random": {
+            "type": "boolean",
+            "description": "Return random matching outfits."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 6
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0
+          },
+          "include_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "If true, attach up to 4 local thumbnail image blocks (external CDN costumes provide URLs only)."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_portraits",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search hairstyle, hair length, or ID in Chinese or English (e.g. \"波波头\", \"wolf cut\", \"短发\", \"long\")."
+          },
+          "hairstyle": {
+            "type": "string",
+            "description": "Hairstyle name filter."
+          },
+          "hair_length": {
+            "type": "string",
+            "description": "Hair length filter (e.g. \"短发\", \"中长发\", \"长发\")."
+          },
+          "featured_only": {
+            "type": "boolean",
+            "default": false
+          },
+          "popular_only": {
+            "type": "boolean",
+            "default": false
+          },
+          "random": {
+            "type": "boolean"
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 6
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0
+          },
+          "include_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "If true, attach up to 4 WebP thumbnail image blocks."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_item_detail",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "character",
+              "pose",
+              "costume",
+              "portrait"
+            ],
+            "description": "Asset gallery type."
+          },
+          "id": {
+            "type": "string",
+            "description": "Exact asset ID (e.g. \"char_001\", \"full_single_P001_front\", \"SPR-0001\", \"f71f980dde3\")."
+          },
+          "use_depth": {
+            "type": "boolean",
+            "default": false,
+            "description": "For poses: preview and prioritize Depth Map instead of 3D mannequin."
+          },
+          "include_image": {
+            "type": "boolean",
+            "default": true,
+            "description": "If true (default), attach the local WebP thumbnail as a visual image content block."
+          }
+        },
+        "required": [
+          "type",
+          "id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "compose_character_recipe",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "character",
+              "mix"
+            ],
+            "description": "Recipe mode when using random=true (\"character\" picks character card + pose; \"mix\" picks portrait + costume + pose). Auto-inferred when IDs are provided."
+          },
+          "character_id": {
+            "type": "string",
+            "description": "Character card ID (e.g. \"char_001\"). Takes precedence over portrait_id."
+          },
+          "portrait_id": {
+            "type": "string",
+            "description": "Portrait ID for Mix Mode (e.g. \"f71f980dde3\")."
+          },
+          "costume_id": {
+            "type": "string",
+            "description": "Costume ID (optional outfit override in Character Mode, or outfit slot in Mix Mode)."
+          },
+          "pose_id": {
+            "type": "string",
+            "description": "Pose ID (e.g. \"full_single_P001_front\")."
+          },
+          "use_depth": {
+            "type": "boolean",
+            "default": false,
+            "description": "Use Depth Map URL instead of 3D mannequin URL for the pose reference."
+          },
+          "style_preset": {
+            "type": "string",
+            "enum": [
+              "none",
+              "realistic",
+              "fashion",
+              "film",
+              "semi_real",
+              "anime",
+              "cel_anime",
+              "render3d",
+              "cyberpunk",
+              "concept_sheet"
+            ],
+            "default": "realistic",
+            "description": "Visual rendering style preset."
+          },
+          "lang": {
+            "type": "string",
+            "enum": [
+              "zh",
+              "en"
+            ],
+            "default": "zh",
+            "description": "Output prompt language (\"zh\" or \"en\")."
+          },
+          "random": {
+            "type": "boolean",
+            "default": false,
+            "description": "Automatically fill missing recipe slots randomly from the SFW gallery."
+          },
+          "include_nsfw": {
+            "type": "boolean",
+            "default": false,
+            "description": "Allow NSFW poses/costumes when random=true (false by default)."
+          },
+          "include_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "Attach WebP thumbnail previews of the selected local reference images."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "build_character_sheet_prompt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "template": {
+            "type": "string",
+            "enum": [
+              "outfit",
+              "lineup",
+              "studio",
+              "classic"
+            ],
+            "default": "outfit",
+            "description": "Sheet layout template: outfit (3:2 3-view + ghost-mannequin breakdown), lineup (16:9 6-panel zero text), studio (3:2 4-panel gray zero text), classic (4:3 profile + 3-view + details)."
+          },
+          "lang": {
+            "type": "string",
+            "enum": [
+              "zh",
+              "en"
+            ],
+            "default": "zh"
+          },
+          "style": {
+            "type": "string",
+            "enum": [
+              "写实",
+              "二次元",
+              "realistic",
+              "anime"
+            ],
+            "default": "写实"
+          },
+          "base_character_id": {
+            "type": "string",
+            "description": "Optional character card ID from the gallery to prefill appearance, outfit, hair, height, and palette."
+          },
+          "name": {
+            "type": "string"
+          },
+          "gender": {
+            "type": "string",
+            "enum": [
+              "女",
+              "男",
+              "female",
+              "male"
+            ]
+          },
+          "age": {
+            "type": "string"
+          },
+          "height": {
+            "type": "string"
+          },
+          "body_type": {
+            "type": "string"
+          },
+          "appearance": {
+            "type": "string"
+          },
+          "outfit": {
+            "type": "string"
+          },
+          "modules": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Right-side breakdown module titles (used for template=\"outfit\")."
+          },
+          "palette": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "5-swatch color palette reference (used for template=\"outfit\")."
+          },
+          "region": {
+            "type": "string"
+          },
+          "occupation": {
+            "type": "string"
+          },
+          "hobbies": {
+            "type": "string"
+          },
+          "personality": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "reference_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4,
+            "default": 0,
+            "description": "Number of reference images the caller will pass to the image model (0 = pure text-to-sheet)."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "latencyMs": 397,
+  "search": {
+    "query": "standing",
+    "role": "pose",
+    "view": "front",
+    "total": 16,
+    "returned": 16,
+    "hidden": {
+      "suggestive": 0,
+      "malformed": 0
+    },
+    "ms": 204
+  },
+  "images": [
+    {
+      "role": "pose",
+      "id": "gallery:pose.full_single_P015_front",
+      "view": "front",
+      "pairId": "gallery:full_single_P015_front",
+      "url": "https://ai-pose-gallery.anhao.app/img/full_single_P015_front.png",
+      "status": 200,
+      "contentType": "image/png",
+      "width": 900,
+      "height": 1200,
+      "bytes": 225412,
+      "sha256": "51f54ceb4d8115f6e29a36a9583a88f896314304101ca035091a1d30394e80aa",
+      "ms": 160,
+      "licenseStatus": "reference-only",
+      "licenseText": "Original creator ギア (@giaaibusi); free for personal learning & AI reference, no resale/redistribution"
+    },
+    {
+      "role": "depth",
+      "id": "gallery:depth.full_single_P015_front",
+      "view": "front",
+      "pairId": "gallery:full_single_P015_front",
+      "url": "https://ai-pose-gallery.anhao.app/img/depth/full_single_P015_front.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "width": 900,
+      "height": 1200,
+      "bytes": 18874,
+      "sha256": "50bd2b827ee646b2115cc29b77756b092263f71576fee6aa2eb84fa7d6410b76",
+      "ms": 263,
+      "licenseStatus": "reference-only",
+      "licenseText": "Original creator ギア (@giaaibusi); free for personal learning & AI reference, no resale/redistribution"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "approval": {
+    "approvedAt": "2026-12-25T00:00:00Z",
+    "approvedBy": "Synthetic fixture generator",
+    "eventId": "synthetic-approval-fixture-hound-1",
+    "revision": 1,
+    "status": "approved"
+  },
+  "displayName": "Bramblewick",
+  "identity": {
+    "anatomy": "canine",
+    "approvalEventId": "synthetic-approval-fixture-hound-1",
+    "approvedRevision": 1,
+    "forbiddenChanges": [
+      "floppy ears",
+      "stand on two legs"
+    ],
+    "id": "fixture-hound",
+    "locks": [
+      "Rust coat with cream legs and ears",
+      "Upright pointed ears"
+    ],
+    "referenceHashes": [
+      "384703f0ab90ccd1b9b3d376e87ad5f894880ba57904e68add68c56278c1a392",
+      "4feea52e760046ebf39362265bc84849eac31096efe9c8540c2d4aff54ccb67c"
+    ]
+  },
+  "kind": "dexpose.identity-manifest",
+  "references": [
+    {
+      "anatomy": "canine",
+      "attribution": "DexPose synthetic fixtures",
+      "file": "front.png",
+      "licenseStatus": "public-domain",
+      "sha256": "384703f0ab90ccd1b9b3d376e87ad5f894880ba57904e68add68c56278c1a392",
+      "view": "front"
+    },
+    {
+      "anatomy": "canine",
+      "attribution": "DexPose synthetic fixtures",
+      "file": "side.png",
+      "licenseStatus": "public-domain",
+      "sha256": "4feea52e760046ebf39362265bc84849eac31096efe9c8540c2d4aff54ccb67c",
+      "view": "side"
+    }
+  ],
+  "schemaVersion": 1,
+  "synthetic": true
+}

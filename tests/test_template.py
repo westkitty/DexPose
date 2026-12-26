@@ -109,6 +109,13 @@ class TemplateTests(unittest.TestCase):
         self.assertNotRegex(source, r"(?m)^[^\n#]*\b(?:main|master)\b")
         self.assertRegex(source, r"(?m)^    needs: build$")
 
+    def test_pages_never_deploys_on_push(self):
+        source = (ROOT / PAGES).read_text(encoding="utf-8")
+        trigger = re.search(r"(?m)^'on':\n((?:  [^\n]+\n)+)", source)
+        self.assertIsNotNone(trigger, "Missing workflow trigger")
+        events = [line.strip() for line in trigger[1].splitlines() if not line.strip().startswith("#")]
+        self.assertEqual(events, ["workflow_dispatch:"])
+
     def test_yaml_syntax_when_parser_available(self):
         ruby = shutil.which("ruby")
         if ruby is None:

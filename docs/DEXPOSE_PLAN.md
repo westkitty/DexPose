@@ -1,5 +1,7 @@
 # DexPose implementation plan
-Date: 2026-12-25 | Status: proposed, not implemented
+Date: 2026-12-25 | Status: implemented in version 0.1.0 except where [project state](../PROJECT_STATE.md) lists remaining work
+
+The text below is the original plan. [Architecture](ARCHITECTURE.md#differences-from-the-plan) lists where the build differs.
 
 ## Mission
 A local-first reference composition workbench for recurring characters, independent of any image generator. Keep identity, anatomy, pose, camera, costume, expression and style in separate typed slots. Produce reproducible reference packets for artists and agents, not automatic canon approvals.

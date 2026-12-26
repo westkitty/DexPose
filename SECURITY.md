@@ -2,10 +2,14 @@
 
 ## Supported versions
 
-Template-derived projects should list the releases they maintain here before publishing a support policy. Until that list is set, consult the project's published release or support documentation for maintenance information.
+DexPose has no published release yet. Fixes go to the default branch.
 
 ## Report a vulnerability privately
 
-If this repository offers **Security → Report a vulnerability**, use that form. Otherwise, use the private reporting route configured by the maintainer at `<SECURITY_CONTACT>`. The maintainer should replace the placeholder before release. Keep suspected vulnerabilities, credentials, and sensitive attachments out of public issues and pull requests.
+If this repository offers **Security → Report a vulnerability**, use that form. If it does not, open an issue that says only that you have a security report and asks for a private way to send it. Keep vulnerability details, credentials and private images out of public issues and pull requests.
 
-Include the affected version or commit, a short impact description, steps to reproduce in a permitted environment, and any relevant logs with sensitive data removed. Include a private way to reach you for follow-up.
+Include the affected commit, the impact, steps to reproduce with synthetic data, and any logs with private details removed.
+
+## What to look for
+
+[Architecture](docs/ARCHITECTURE.md#boundaries) lists the boundaries DexPose is meant to protect. Reports about private names or images leaving the computer, the vault accepting unapproved content, or another website reaching the local service are especially useful.
